@@ -1,0 +1,15 @@
+library-loans/
+├── README.md
+├── .gitignore
+└── src/
+    ├── Main.java
+    ├── LibraryConsole.java
+    ├── Library.java
+    ├── Member.java
+    ├── Loan.java
+    ├── Item.java
+    ├── Book.java
+    ├── Magazine.java
+    ├── BoardGame.java
+    ├── Genre.java
+    └── LendResult.java
